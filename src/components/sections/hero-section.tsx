@@ -104,12 +104,9 @@ export function HeroSection() {
           </Reveal>
         </div>
 
-        <Reveal
-          delay={0.14}
-          className="flex justify-center lg:col-span-5 lg:justify-end"
-        >
+        <div className="flex justify-center lg:col-span-5 lg:justify-end">
           <HeroAvatarShowcase />
-        </Reveal>
+        </div>
       </div>
     </section>
   );
