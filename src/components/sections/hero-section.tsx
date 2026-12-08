@@ -40,7 +40,7 @@ export function HeroSection() {
           <Reveal delay={0.08}>
             <h1
               id="hero-heading"
-              className="mt-6 text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl xl:text-7xl"
+              className="mt-6 bg-gradient-to-br from-foreground via-foreground to-foreground/65 bg-clip-text text-4xl font-bold tracking-tight text-transparent sm:text-5xl lg:text-6xl xl:text-[4.25rem] xl:leading-[1.05]"
             >
               {personal.name}
             </h1>
