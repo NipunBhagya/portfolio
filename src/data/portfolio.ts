@@ -137,7 +137,7 @@ export interface PortfolioData {
 
 export const portfolioData: PortfolioData = {
   meta: {
-    siteUrl: "https://nipunbhagya.dev",
+    siteUrl: "https://portfolionipunb.vercel.app",
     title: "Nipun Bhagya — Associate Software Engineer (Mobile)",
     description:
       "Personal developer portfolio of Nipun Bhagya, Associate Software Engineer (Mobile) in Colombo, Sri Lanka. Building production Android (Kotlin / Java), iOS (Swift), Flutter, and Compose Multiplatform apps.",
@@ -164,9 +164,8 @@ export const portfolioData: PortfolioData = {
     subHeadline:
       "Building production Android (Kotlin / Java), iOS (Swift), Flutter, and Compose Multiplatform apps.",
     cvUrl: "/cv/Nipun_Bhagya_CV.pdf",
-    // TODO: Replace with your direct email address
-    email: "your.email@example.com",
-    emailIsPlaceholder: true,
+    email: "nipunblolctech@gmail.com",
+    emailIsPlaceholder: false,
   },
 
   navigation: [
@@ -198,10 +197,9 @@ export const portfolioData: PortfolioData = {
     email: {
       id: "email",
       label: "Email",
-      // TODO: Update with your real email address
-      handle: "your.email@example.com",
-      url: "mailto:your.email@example.com",
-      isPlaceholder: true,
+      handle: "nipunblolctech@gmail.com",
+      url: "mailto:nipunblolctech@gmail.com",
+      isPlaceholder: false,
     },
   },
 
